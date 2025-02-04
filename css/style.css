@@ -836,5 +836,19 @@ a:focus {
   color: inherit;
 }
 
+#whatsapp-icon {
+  position: fixed;
+  bottom: 20px; /* Adjust position from the bottom */
+  right: 20px;  /* Adjust position from the right */
+  z-index: 9999; /* Make sure it's above other elements */
+}
+
+#whatsapp-icon img {
+  width: 60px; /* Adjust the size of the icon */
+  height: 60px;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
 /* end footer section*/
 /*# sourceMappingURL=style.css.map */
